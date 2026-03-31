@@ -591,7 +591,7 @@ RETRIEVAL_K = 4 (top K documents)
 ## 📁 Project Structure
 
 ```
-Syams Ai/
+Gyathri Ai/
 ├── app.py                      # Original monolithic application (backup)
 ├── app_new.py                  # New modular main application
 ├── requirements.txt            # Python dependencies
